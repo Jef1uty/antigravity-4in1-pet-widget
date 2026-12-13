@@ -1,0 +1,26 @@
+{
+  "name": "antigravity-4in1-pet-widget",
+  "version": "1.0.0",
+  "description": "4-in-1 multi-character desktop pet HUD widget plugin for Google Antigravity (Xiaoke / Hajimi / GPT-Niang / DeepSeek Whale) with live Antigravity quota display and customizable character roasts.",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "node src/build_widget.cjs",
+    "install-plugin": "node setup.cjs --kill --relaunch",
+    "install-plugin:files": "node setup.cjs --plugin-only",
+    "uninstall-plugin": "node setup.cjs --uninstall --kill --relaunch",
+    "check": "node setup.cjs --check"
+  },
+  "keywords": [
+    "antigravity",
+    "antigravity-plugin",
+    "antigravity-widget",
+    "desktop-pet",
+    "4in1",
+    "gemini",
+    "widget"
+  ]
+}

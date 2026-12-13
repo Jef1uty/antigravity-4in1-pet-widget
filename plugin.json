@@ -1,0 +1,12 @@
+{
+  "name": "antigravity-4in1-pet-widget",
+  "displayName": "Antigravity 四合一桌宠挂件",
+  "version": "1.0.0",
+  "description": "Google Antigravity 应用内四合一多角色桌宠挂件插件：完整沿用小克 Q 弹手感与气泡交互，内置小克（静态/动态）、哈基米（紫瞳/异瞳）、GPT龙娘、大肥鱼 6 款角色一键切换并自动记忆上次角色；每类角色拥有独立配色字体与专属吐槽台词库，支持可视化新增/删除吐槽、实时 Antigravity 额度查询与回合结束提示。",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "帮我查询当前 Antigravity 的 Gemini 与 Claude 剩余额度",
+    "刷新四合一桌宠挂件的 Antigravity 额度状态",
+    "查看 Antigravity 四合一桌宠挂件插件的安装与使用说明"
+  ]
+}

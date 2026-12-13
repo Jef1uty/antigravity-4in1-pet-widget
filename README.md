@@ -141,7 +141,7 @@ antigravity-4in1-pet-widget/
 
 本项目在开发与角色/台词/交互设计中参考并整合了以下优秀项目，特此致谢：
 
-- **XiaokePet**（小克桌宠核心交互、气泡引擎、音效与设置体系）
+- [dsh-xiaoke-widget](https://github.com/aklnaaw/dsh-xiaoke-widget)（小克桌宠核心交互、气泡引擎、音效与设置体系）
 - [antigravity-observer](https://github.com/yunjuanyunshu114-byte/antigravity-observer)（Antigravity 客户端集成思路与哈基米角色素材参考）
 - [DeepSeek-Balance-Whale-Widget](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget)（大肥鱼角色与原版吐槽台词）
 - [dsh-gpt-niang-widget](https://github.com/xixingyingmie/dsh-gpt-niang-widget)（GPT 龙娘角色与原版吐槽台词）
